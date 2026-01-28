@@ -1,0 +1,5 @@
+{
+  "name": "Burmese Movie Recap AI",
+  "description": "An AI-powered application that converts video or transcripts into engaging Burmese movie recaps with audio narration.",
+  "requestFramePermissions": []
+}
